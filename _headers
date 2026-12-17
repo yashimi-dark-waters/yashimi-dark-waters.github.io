@@ -1,0 +1,7 @@
+/books/*.epub
+  Content-Type: application/epub+zip
+  Content-Disposition: attachment
+
+/books/*.fb2
+  Content-Type: application/x-fictionbook+xml; charset=utf-8
+  Content-Disposition: attachment
