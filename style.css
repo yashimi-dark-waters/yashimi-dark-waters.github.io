@@ -162,3 +162,4 @@ p.mark{margin:-12px 0 22px;font-size:22px}
 .about .contact a{color:var(--accent)}
 .about .note{font-style:italic;color:var(--muted)}
 .book .credit{font-size:14px;color:var(--faint)!important;font-style:italic;margin-top:1.2em}
+.book .byline{margin:-14px 0 20px;color:var(--muted)!important;font-family:var(--serif);font-size:20px;letter-spacing:.03em}
